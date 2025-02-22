@@ -1,0 +1,1 @@
+# [คอมไพเลอ](https://th.m.wikipedia.org/wiki/%E0%B8%84%E0%B8%AD%E0%B8%A1%E0%B9%84%E0%B8%9E%E0%B9%80%E0%B8%A5%E0%B8%AD%E0%B8%A3%E0%B9%8C#)# [WikipediaChatchawaljorasa](https://th.m.wikipedia.org/wiki/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%8A%E0%B9%89:Chatchawaljorasa)Welcome to the Javacompi wiki!
